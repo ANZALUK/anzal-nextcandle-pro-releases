@@ -3,7 +3,7 @@
   "latest_version": "3.2.56",
   "minimum_supported_version": "3.2.54",
   "mandatory": true,
-  "download_url": "https://github.com/ANZALUK/anzal-nextcandle-pro-releases/releases/download/v3.2.56/Ferix.Software.Pro.V2.Golden49.V3.2.56.FINAL.exe",
-  "sha256": "3259b355319c3ff9b610bda2e26fa6477700231b25a95ba5ed5db14248c819e2",
-  "release_notes": "Ferix Software Pro V2 Golden49 V3.2.56 FINAL. Original Golden49 signal analysis logic retained; improved Start Trading and balanced default window size."
+  "download_url": "https://github.com/ANZALUK/anzal-nextcandle-pro-releases/releases/download/v3.2.56-public-final/Ferix.Software.Pro.V2.V3.2.56.FINAL.exe",
+  "sha256": "f0cb7f5e388003f7f643820d74866e28f46ffd00c9dc6c72d4c3869518c5a278",
+  "release_notes": "Ferix Software Pro V2 V3.2.56 FINAL — Golden49 OTC and Live20 engines. Owner-tested public installer."
 }
